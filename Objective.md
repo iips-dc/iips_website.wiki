@@ -1,0 +1,2 @@
+##1.4 Objective:
+The purpose of this project is to create a simple,dynamic,easy to navigate,effective website with mobile responsive design which automates the result procedure,request issuing system(bonified,mark sheets)inside IIPS.The users of the IIPS can manage(create,edit,view) the profile in the real time .The intendedusers of the system are students staff, faculties and visitors
