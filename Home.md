@@ -7,9 +7,8 @@ following:
 * Learning project management activities used for the project.
 * User manual to answer all user's query and FAQs.
 * Guide lines for those who want to develop webiste similar like IIPS's Website.
-
-1.[Introduction](https://github.com/iips-dc/iips_website/wiki/Introduction)
-2.[Current-System-and-proposed-system](https://github.com/iips-dc/iips_website/wiki/Current-System-and-proposed-system:)
+1. [Introduction](https://github.com/iips-dc/iips_website/wiki/Introduction)
+2. [Current-System-and-proposed-system](https://github.com/iips-dc/iips_website/wiki/Current-System-and-proposed-system:)
 3.[Feasibiltiy](https://github.com/iips-dc/iips_website/wiki/Feasibility)
 4.[Analysis](https://github.com/iips-dc/iips_website/wiki/Analysis)
 5.[Project palnning](https://github.com/iips-dc/iips_website/wiki/Project-Planning)
