@@ -1,1 +1,1 @@
-Welcome to the iips_website wiki!
+Welcome to the iips_website Documentation!
