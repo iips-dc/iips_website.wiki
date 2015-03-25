@@ -1,4 +1,5 @@
-[The Client Organization](https://github.com/iips-dc/iips_website/wiki/Introduction)
+[The Client Organization](https://github.com/iips-dc/iips_website/wiki/Introduction#Client)
+[Problem Definition](https://github.com/iips-dc/iips_website/wiki/Introduction#Problem)
 
 ## 1.1 The Client Organization:
 The International Institute of Professional Studies(IIPS) is an autonomous department of Devi Ahilya vishwavidyalaya establish in the year 1992.Department offers integrated post-graduate courses in the fields of computer and management.In computer field it provides MTech(IT) and MCA integrated programs.In Management field it provides different management programs MBA(MS),MBA(APR),MBA(TA),B.Com.Admission are done in the department by an Entrance Exam i.e Common Entrance Test(CET)conducted by DAVV.Each batch of any program is allotted a batch facilitator(BF) that maintains maximum record of that batch.Above BF over the one program ,one program incharge (PI) and then Head of that part is present in the organization.Result section for result, account section for fees and library section are made in the department to perform their
