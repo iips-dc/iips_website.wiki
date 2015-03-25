@@ -29,5 +29,5 @@ The various benefits that can be realized from this project are as follows:
 * Facilities can distribute notes and video lectures to the students using download section.
 * Student can download the syllabus, internal and main exam time table and results.
 * No dependency on a specific person to get required information. Student can direct
-Gather the required information form system.
+gather the required information form system.
 
