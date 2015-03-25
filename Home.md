@@ -6,5 +6,5 @@ following:
 * Development of additional functionality including mobile apps.
 * Learning project management activities used for the project.
 * User manual to answer all user's query and FAQs.
-* Guide lines for those who want to develop webistesimilar like IIPS's Website.
+* Guide lines for those who want to develop webiste similar like IIPS's Website.
 
