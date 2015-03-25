@@ -1,4 +1,4 @@
-1.  [The Client Organization](https://github.com/iips-dc/iips_website/wiki/Introduction#Client)
+1.1 [The Client Organization](https://github.com/iips-dc/iips_website/wiki/Introduction#Client)
 1.2 [Problem Definition](https://github.com/iips-dc/iips_website/wiki/Problem-Definition)
 1.3 [Aim](https://github.com/iips-dc/iips_website/wiki/Aim)
 1.4 [Objective](https://github.com/iips-dc/iips_website/wiki/Objective)
