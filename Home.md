@@ -8,3 +8,5 @@ following:
 * User manual to answer all user's query and FAQs.
 * Guide lines for those who want to develop webiste similar like IIPS's Website.
 
+1.[Introduction](https://github.com/iips-dc/iips_website/wiki/Introduction)
+
