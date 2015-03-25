@@ -19,3 +19,15 @@ The purpose of this project is to create a simple,dynamic,easy to navigate,effec
 ##1.5 Project Goals:
 The IIPS website being created will be a decentralized system,where individual users will be responsible for their updating.The Users of IIPS once enrolled in the institute,data entry of the student/faculty/staff is made by the data entry operator.Once the data entry operator made the entry a user is created in the system.Once the user is created the user can edit his/her profile by his own. Some of the users of system can update the results,news,notices and issue the request for mark sheets or register a complaint to an authority.The students can view their result.
 
+##1.6 Benefits:
+The various benefits that can be realized from this project are as follows:
+* To reduce the queries of students of institute.
+* Easy maintenance of information.
+* To provide on time solution for the students.
+* Information and notice can sends to the students timely.
+* Reduce the work load of the staff members.
+* Facilities can distribute notes and video lectures to the students using download section.
+* Student can download the syllabus, internal and main exam time table and results.
+* No dependency on a specific person to get required information. Student can direct
+Gather the required information form system.
+
