@@ -7,13 +7,13 @@ following:
 * Learning project management activities used for the project.
 * User manual to answer all user's query and FAQs.
 * Guide lines for those who want to develop webiste similar like IIPS's Website.
-. [Introduction](https://github.com/iips-dc/iips_website/wiki/Introduction)
-. [Current-System-and-proposed-system](https://github.com/iips-dc/iips_website/wiki/Current-System-and-proposed-system:)
-. [Feasibiltiy](https://github.com/iips-dc/iips_website/wiki/Feasibility)
-. [Analysis](https://github.com/iips-dc/iips_website/wiki/Analysis)
-. [Project palnning](https://github.com/iips-dc/iips_website/wiki/Project-Planning)
-. [Design](https://github.com/iips-dc/iips_website/wiki/Design) 
-. [Implementation](https://github.com/iips-dc/iips_website/wiki/Implementation) 
-. [Code Snippnet](https://github.com/iips-dc/iips_website/wiki/Code-Snippnet)  
-. [Testing](https://github.com/iips-dc/iips_website/wiki/Testing) 
-. [Future Prospective](https://github.com/iips-dc/iips_website/wiki/Future-Prospective) 
+*  [Introduction](https://github.com/iips-dc/iips_website/wiki/Introduction)
+*  [Current-System-and-proposed-system](https://github.com/iips-dc/iips_website/wiki/Current-System-and-proposed-system:)
+*  [Feasibiltiy](https://github.com/iips-dc/iips_website/wiki/Feasibility)
+*  [Analysis](https://github.com/iips-dc/iips_website/wiki/Analysis)
+*  [Project palnning](https://github.com/iips-dc/iips_website/wiki/Project-Planning)
+*  [Design](https://github.com/iips-dc/iips_website/wiki/Design) 
+*  [Implementation](https://github.com/iips-dc/iips_website/wiki/Implementation) 
+*  [Code Snippnet](https://github.com/iips-dc/iips_website/wiki/Code-Snippnet)  
+*  [Testing](https://github.com/iips-dc/iips_website/wiki/Testing) 
+*  [Future Prospective](https://github.com/iips-dc/iips_website/wiki/Future-Prospective) 
