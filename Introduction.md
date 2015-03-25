@@ -1,5 +1,5 @@
 ###1.1 The Client Organization:
- International institute of professional studies
+International Institute of Professional Studies(IIPS) is an autonomous department of Devi Ahiliya Vishwavidyalaya established in the year 1992 
                  
   International Institute of Professional Studies (IIPS) is an autonomous department 
   of Devi Ahilya Vishwavidyalaya established in the year 1992. Department offers integrated
