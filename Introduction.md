@@ -1,10 +1,10 @@
-1.#Client Organization(#Client Organization)
-2.#Problem Definition(#Problem Definition)
-3.#Aim(#Aim)
-4.#Objective(#Objective) 
-5.#Project Goals(#Project Goals)
-6.#Benefits(#Benefits)
-7.Methodology(#Methodology)   
+1.[Client Organization](#Client Organization)
+2.[Problem Definition](#Problem Definition)
+3.[Aim](#Aim)
+4.[Objective](#Objective) 
+5.[Project Goals](#Project Goals)
+6.[Benefits](#Benefits)
+7.[Methodology](#Methodology)   
 ##Client Organization
 International Institute of Professional Studies (IIPS) is an autonomous department of Devi Ahilya Vishwavidyalaya established in the year 1992. Department offers integrated post-graduate courses in the fields of computer and management. In computer field it provides MTech (IT) and MCA both are integrated program. In Management field it provides different management programs MBA (MS), MBA (APR), MBA (TA), B.Com. Admissions are done in department by an Entrance Exam i.e. Common Entrance Test (CET) Conducted by DAVV. Each batch of any program is allotted a batch facilitator (BF) that maintains maximum record of that batch. Above BF over the one program one program incharge (PI) and then Head of that part is present in the organization.Result section , account section and library sections are made in department to perform their corresponding activities.
 
