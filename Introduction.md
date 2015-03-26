@@ -1,8 +1,15 @@
-##Client Organization(#Client Organization)
+1.#Client Organization(#Client Organization)
+2.#Problem Definition(#Problem Definition)
+3.#Aim(#Aim)
+4.#Objective(#Objective) 
+5.#Project Goals(#Project Goals)
+6.#Benefits(#Benefits)
+7.Methodology(#Methodology)   
+##Client Organization
 International Institute of Professional Studies (IIPS) is an autonomous department of Devi Ahilya Vishwavidyalaya established in the year 1992. Department offers integrated post-graduate courses in the fields of computer and management. In computer field it provides MTech (IT) and MCA both are integrated program. In Management field it provides different management programs MBA (MS), MBA (APR), MBA (TA), B.Com. Admissions are done in department by an Entrance Exam i.e. Common Entrance Test (CET) Conducted by DAVV. Each batch of any program is allotted a batch facilitator (BF) that maintains maximum record of that batch. Above BF over the one program one program incharge (PI) and then Head of that part is present in the organization.Result section , account section and library sections are made in department to perform their corresponding activities.
 
 
-##Problem Defination(#Problem Defination)
+##Problem Definition
 The Following points describe the problem domain at the client organization:-
 Old site was fully static.
 In the old site updating the information as well as uploading new information was a difficult task.
@@ -10,16 +17,16 @@ Documentation of current site was not available.
 It's not easy to include new member in the development team because project was not properly planned.
 In the old site code was not intended and comments in code was not mentioned.
 
-##Aim(#Aim)
+ ##Aim
 Our main aim is to update all people who are willing to know about institute's recent activity.
 
-##Objective(#Objective)
+##Objective
 The purpose of this project is to create a simple,dynamic,easy to navigate,effective website with mobile responsive design which automates the result procedure,request issuing system(bonified,mark sheets)inside IIPS.The users of the IIPS can manage(create,edit,view) the profile in the real time .The intendedusers of the system are students staff, faculties and visitors.
 
-##Project Goals(#Project Goals)
+##Project Goals
 The IIPS website being created will be a decentralized system,where individual users will be responsible for their updating.The Users of IIPS once enrolled in the institute,data entry of the student/faculty/staff is made by the data entry operator.Once the data entry operator made the entry a user is created in the system.Once the user is created the user can edit his/her profile by his own. Some of the users of system can update the results,news,notices and issue the request for mark sheets or register a complaint to an authority.The students can view their result.
 
-##Benefits(#Benefits)
+##Benefits
 The various benefits that can be realized from this project are as follows:
 To reduce the queries of students of institute.
 Easy maintenance of information.
@@ -30,7 +37,7 @@ Facilities can distribute notes and video lectures to the students using downloa
 Student can download the syllabus, internal and main exam time table and results.
 No dependency on a specific person to get required information. Student can direct gather the required information form system.
 
-1.7 Methodology(#Methodology)
+1.7 Methodology
 The project plan is to carry the design and implementation of the project in a completely step-by-step manner. The entire project is divided in the following phases:-
 
 Phase 1 – Study and Analysis Phase:
@@ -114,7 +121,4 @@ When a request to receive assistance from an information system is made, the fir
 
 * Design of a system - It produces the details that state how the system will meet the requirements specified during systems analysis.
   *  Design of report and output -> Design of input data and form, and data to be stored -> Calculation performed-  > validation and verification code done-> testing.
-
-
-
 
