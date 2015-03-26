@@ -2,7 +2,7 @@
 2. [Problem Definition](#problem-definition)
 3. [Aim](#aim)
 4. [Objective](#objective) 
-5. [Project Goals](#project-Goals)
+5. [Project Goals](#project-goals)
 6. [Benefits](#benefits)
 7. [Methodology](#methodology)   
 
