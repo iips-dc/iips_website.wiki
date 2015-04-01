@@ -1,5 +1,4 @@
-##Analysis
-Study and Analysis
+##Study and Analysis
 Questionnaire done to know : -
 * Problem encountered by the student during admission.
 * The facilities provided in the institute.
