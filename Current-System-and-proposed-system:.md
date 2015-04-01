@@ -1,5 +1,5 @@
 
-##Current System and proposed system:
+##Current System and Proposed System:
 1. [Current System](#current-system)
 2. [Limitations of Current System](#limitation-of-current-system)
 3. [Proposed System](#proposed-system)
@@ -21,5 +21,5 @@ Current System is developed in ASP.net ,this prototype was created keeping in mi
 The IIPS website being created will be a decentralized system, where individual users will be responsible for their updating. The users of IIPS once enrolled in institute, a data entry of the student/faculty/staff is made by the data entry operator. After the data entry is made a user is created in the system. Once the user is created the user can edit his/her profile by his own.Some of the users of system can update the results, news, notices and issue the request for mark sheets or register a complaint to an authority. The students can view their result.
 
 
-##objective of proposed System":
+##Objective of Proposed System:
 To create a simple, dynamic,easy to navigate, effective website with mobile responsive design which automates the result procedure,request issuing system (bonafide, marksheets) inside IIPS.The users of the IIPS can manage (create,edit, view) the profile in real time.The intended users of the system are students, staff, faculties and visitors.
