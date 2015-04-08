@@ -10,11 +10,11 @@
 
 ##Document Plan
 The design and implementation of this project has been carried out in a completely step-by-step manner.
-*Questionnaire
-*Survey
-*Design Document
-*Software Requirement Specification
-*Coding ? Testing ? Project Report
+* Questionnaire
+* Survey
+* Design Document
+* Software Requirement Specification
+* Coding ? Testing ? Project Report
 
 ##Team Structure 
 
