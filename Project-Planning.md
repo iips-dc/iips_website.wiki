@@ -18,7 +18,7 @@ The design and implementation of this project has been carried out in a complete
 
 ##Team Structure 
 
-![doc](https://cloud.githubusercontent.com/final.png) 
+![ts](https://cloud.githubusercontent.com/assets/7643806/7104532/77ab1f78-e105-11e4-8ac0-4e75aabd8ddb.PNG) 
 
 
 
