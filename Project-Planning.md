@@ -20,7 +20,7 @@ The design and implementation of this project has been carried out in a complete
 
 ###Team Structure For IIPS Website Project
 ![teaamstructureofiipswebsite](https://cloud.githubusercontent.com/assets/7643806/7104867/565dd3c8-e11a-11e4-9a9e-1ab7110a9be4.PNG)
-![teamstructureofiipswebsitedoc](https://cloud.githubusercontent.com/assets/7643806/7104865/4a2eb18a-e11a-11e4-9fcd-4e36eae3ec2a.PNG)
+
 
 ###Team Structure For IIPS Website Documentation
 ![teamstructureofiipswebsitedoc](https://cloud.githubusercontent.com/assets/7643806/7104865/4a2eb18a-e11a-11e4-9fcd-4e36eae3ec2a.PNG)
