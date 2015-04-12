@@ -18,12 +18,10 @@ The design and implementation of this project has been carried out in a complete
 
 ##Team Structure For IIPS Website Project
 
-![teamstructureforiipswebsite](https://cloud.githubusercontent.com/assets/7643806/7104681/9dbf6afc-e10f-11e4-85f1-115abe11fefe.PNG)
 
 ##Team Structure For IIPS Website Documentation
 
-![teamstructure](https://cloud.githubusercontent.com/assets/7643806/7104632/d18af728-e10c-11e4-86d6-d69ca6e06714.PNG)
- 
+
 
 
 ##Project Deliverable
