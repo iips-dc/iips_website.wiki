@@ -16,10 +16,34 @@ The design and implementation of this project has been carried out in a complete
 * Software Requirement Specification
 * Coding ? Testing ? Project Report
 
-##Team Structure 
+##Team Structure For IIPS Website Project
 
-![ts](https://cloud.githubusercontent.com/assets/7643806/7104532/77ab1f78-e105-11e4-8ac0-4e75aabd8ddb.PNG) 
+![teamstructureforiipswebsite](https://cloud.githubusercontent.com/assets/7643806/7104681/9dbf6afc-e10f-11e4-85f1-115abe11fefe.PNG)
 
+##Team Structure For IIPS Website Documentation
+
+![teamstructure](https://cloud.githubusercontent.com/assets/7643806/7104632/d18af728-e10c-11e4-86d6-d69ca6e06714.PNG)
+ 
+
+
+##Project Deliverable
+
+* Project Report 
+Project report provides an introduction to current system and system to be built. It gives the brief knowledge of current system 
+
+* Project Documentation:
+A complete documentation is given in the form of SRS. **Software Requirement Specification** [SRS]()  
+it provided an introduction of the current system and the system to be built. This overview includes the purpose of SRS and a brief knowledge of the current system. The overview also provided an introduction of the proposed system.
+SRS  
+ 
+
+
+
+
+
+
+
+ 
 
 
 
