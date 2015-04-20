@@ -111,7 +111,7 @@ Phase 4 – Testing and Implementation Testing is done on various test cases and
 * Testing on each form by taking different user cases.
 * Records are managed when information was change or new information is uploading on the site. 
 Testing is done by:- 
-Black box testing, White box testing and unit testing and finally after first iteration beta version of the site was launched for beta testing.
+Black box testing, White box testing and unit testing 
 The above plan follows the Software Development Life Cycle (SDLC) model for the development of the proposed system. There are several ways for developing software. They consist of the following steps: 
 * Preliminary Investigation -
 When a request to receive assistance from an information system is made, the first system activity, the preliminary investigation begins. It has three parts- 
