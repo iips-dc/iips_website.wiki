@@ -12,7 +12,7 @@ International Institute of Professional Studies (IIPS) is an autonomous departme
 
 ## Problem Definition
 The following points describe the problem domain at the client organization:-
-* Old site was fully static.
+* Old site was developed in asp.net .
 * In the old site updating the information as well as uploading new information was a difficult task.
 * Documentation of old site was not available.
 * It's not easy to include new member in the development team because project was not properly planned.
@@ -22,21 +22,20 @@ The following points describe the problem domain at the client organization:-
 Our main aim is to update all people who are willing to know about institute's recent activity.
 
 ## Objective
-The purpose of this project is to create a simple,dynamic,easy to navigate,effective website with mobile responsive design which automates the result procedure,request issuing system(bonified,mark sheets)inside IIPS.The users of the IIPS can manage(create,edit,view) the profile in the real time .The intendedusers of the system are students staff, faculties and visitors.
+The purpose of this project is to create a simple,static,easy to navigate,effective website with mobile responsive design which automates the result procedure,request issuing system(bonified,mark sheets)inside IIPS.The users of the IIPS can get updates aboout the insititute in the real time .The intended users of the system are students staff, faculties and visitors.
 
 ## Project Goals
-The IIPS website being created will be a decentralized system,where individual users will be responsible for their updating.The Users of IIPS once enrolled in the institute,data entry of the student/faculty/staff is made by the data entry operator.Once the data entry operator made the entry a user is created in the system.Once the user is created the user can edit his/her profile by his own. Some of the users of system can update the results,news,notices and issue the request for mark sheets or register a complaint to an authority.The students can view their result.
+The IIPS website being created will be a decentralized system,where authorized users will be responsible for its updating so that students can get updates of the recent activities.The students can view their result,forth coming events and any recent information in real time .
 
 ## Benefits
 The various benefits that can be realized from this project are as follows:
 To reduce the queries of students of institute.
 Easy maintenance of information.
-To provide on time solution for the students.
-Information and notice can sends to the students timely.
-Reduce the work load of the staff members.
+To provide on time information about the institute to the visitor.
+Reduce the work load of the developers for its updates.
 Facilities can distribute notes and video lectures to the students using download section.
 Student can download the syllabus, internal and main exam time table and results.
-No dependency on a specific person to get required information. Student can direct gather the required information form system.
+No dependency on a specific person to get required information. Student can direct gather the required information from system.
 
 ## Methodology
 The project plan is to carry the design and implementation of the project in a completely step-by-step manner. The entire project is divided in the following phases:-
@@ -89,7 +88,6 @@ Phase 1 – Study and Analysis Phase:
   * Facebook official alumni group
 * Institute's name, Contact link, phone, address, sitemap, last update etc in footer
 * News/events/notice board The following features might be difficult to implement and are thus optional:
-* Embed IIPS email login box (http://iips.edu.in/mail/) on homepage (similar to http://www.dauniv.ac.in/)
 * Search box Suggest that following sections should be removed from current version of homepage:
   * Name of college and IIPS description at the bottom of website. 
 
@@ -118,8 +116,8 @@ The above plan follows the Software Development Life Cycle (SDLC) model for the 
 When a request to receive assistance from an information system is made, the first system activity, the preliminary investigation begins. It has three parts- 
     1. Requirement clarification - All the requirement of the new proposed system is collect by study and analysis      phase. 
     2. Feasibility analysis - An important outcome, the system is technically feasible, institute budget is kept in mind, so economically supportive, and implementation is not so difficult, so operationally feasible. 
-    3. Request Approval - Not all requests are desirable or feasible. So the development center incharge and authority decides which one are important and then we schedule them accordingly.
+    3. Request Approval - Not all requests are desirable or feasible. So the development center in charge and authority decides which one are important and then we schedule them accordingly.
 
 * Design of a system - It produces the details that state how the system will meet the requirements specified during systems analysis.
-  *  Design of report and output -> Design of input data and form, and data to be stored -> Calculation performed-  > validation and verification code done-> testing.
+ 
 
