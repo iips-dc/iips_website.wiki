@@ -1,5 +1,5 @@
 ##Welcome to the iips_website Documentation!
-Technological advancements,change in requriements,alteration of government policies are the prime factors for development of new system.A well defined document will provide sustainability and maintainability to this newly developed system gap between two batches.Since this system is developed by a particular batch of students and will be maintained by another batch of the students,so a well designed document is must needed. This document will bridge the communication gap between two batches.It is helpfull and usable asset for IIPS-DC.This document of "IIPS Website" is a reference document for the
+Technological advancements,change in requriements,alteration of government policies are the prime factors for development of new system.A well defined document will provide sustainability and maintainability to this newly developed system .Since this system is developed by a particular batch of students and will be maintained by another batch of the students,so a well designed document is must needed. This document will bridge the communication gap between two batches.It is helpfull and usable asset for IIPS-DC.This document of "IIPS Website" is a reference document for the
 following:
 * Future enhancement of "IIPS Website".
 * Brief design philosophy of current version.
