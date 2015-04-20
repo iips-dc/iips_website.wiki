@@ -6,7 +6,7 @@
 4. [Objective of Proposed System](#objective-of-proposed-system)  
 
 ##Current System
-Current System is developed in ASP.net ,this prototype was created keeping in mind that developer should not need to make it complex,but debugging of code is hard in this technology.
+Current System is developed in ASP.net ,this prototype was created keeping in mind that developer should not need to make it complex,but debugging of code is hard plus asp.net is dying technology due to which there is shortage of asp.net developers.This site is made with the idea of centralization of updation i.e any changes were made by the developers only .Since updation of information can not be done properly, this is the main failure of the present site.  
 
 ##Limitations of Current System
 *  Current site is fully static.
