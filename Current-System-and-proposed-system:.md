@@ -22,4 +22,4 @@ The IIPS website being created will be a decentralized system, where authorized 
 
 
 ##Objective of Proposed System:
-To create a simple,easy to navigate, effective website with mobile responsive design which automates the result procedure,request issuing system (bonafide, marksheets) inside IIPS.The main objective of the project is the decentralization so that website can be updated in real time .The intended users of the system are students, staff, faculties and visitors.
+To create a simple,easy to navigate, effective website with mobile responsive design which automates the result procedure,request issuing system (bonafide, marksheets) inside IIPS.The main objective of the project is  decentralization so that website can be updated in real time .The intended users of the system are students, staff, faculties and visitors.
