@@ -100,6 +100,7 @@ Phase 2 - Design Phase: In this phase the database design of the system are made
 * Flow chart of each process of DFD is constructed for better flow of data and its verification. (included in project report)
 * Proposed the physical design of the system.
 * Defining hardware and software requirements.
+
 Phase 3 - Coding Phase
 
 The design of the system is implemented through actual code.
