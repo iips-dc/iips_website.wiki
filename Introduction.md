@@ -30,10 +30,9 @@ The IIPS website being created will be a decentralized system,where authorized u
 ## Benefits
 The various benefits that can be realized from this project are as follows:
 * Easy maintenance of institute and students related information.
-* Resolution of students queries at faster rate.Easy maintenance of information.
-* To provide on time information about the institute to the visitor.
-* Reduce the work load of the developers for its updates.
-* Facilities can distribute notes and video lectures to the students using download section.
+* Resolution of students queries at faster rate.
+* To provide real time information about the institute and students related information.
+* Decentralization of updation of information will reduce developers work load.
 * Student can download the syllabus, internal and main exam time table and results.
 * No dependency on a specific person to get required information. Student can direct gather the required       information from system.
 
