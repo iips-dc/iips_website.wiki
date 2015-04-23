@@ -13,12 +13,12 @@ Black Box testing is done in the project to remove the errors:
 ![blackbody](https://cloud.githubusercontent.com/assets/7643806/7298268/0e5718c0-e9ec-11e4-984a-40c041ed3bda.PNG)
 
 The Above Diagram is For following Source:
-1) Time Tables
-2) Syllabus
-3) Formats
-4) Faculty CV’s
-5) Courses PPTs by Subject Teachers
-6) Miscellaneous
+* 1) Time Tables
+* 2) Syllabus
+* 3) Formats
+* 4) Faculty CV’s
+* 5) Courses PPTs by Subject Teachers
+* 6) Miscellaneous
 
 
 
