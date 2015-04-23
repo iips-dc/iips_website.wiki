@@ -15,7 +15,7 @@ Step 3:
 
 Step 4:
 
-follow the path textfiles -> Notices -> 
+follow the path textfiles -> Notices -> notices.txt
 
 ![1 28](https://cloud.githubusercontent.com/assets/7643806/7296352/6447f282-e9dc-11e4-8433-d3bbf7184691.PNG)
 
@@ -24,3 +24,7 @@ follow the path textfiles -> Notices ->
 
 
 ![1 35](https://cloud.githubusercontent.com/assets/7643806/7296514/f11d34dc-e9dd-11e4-85f4-ce2d65ac47a8.PNG)
+
+
+
+![160](https://cloud.githubusercontent.com/assets/7643806/7296608/b029a50e-e9de-11e4-865c-8b6dac8f4325.PNG)
