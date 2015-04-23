@@ -37,3 +37,9 @@ editing notices.txt
 
 
 ![afterediting1](https://cloud.githubusercontent.com/assets/7643806/7296893/610d5350-e9e1-11e4-832b-037fe6895e0a.PNG)
+
+
+after editing it will look like this
+
+![final submiss](https://cloud.githubusercontent.com/assets/7643806/7296992/265d3bde-e9e2-11e4-86f1-09d3fed15be4.PNG)
+
