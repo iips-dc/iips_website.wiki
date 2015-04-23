@@ -9,7 +9,7 @@ Black Box testing is done in the project to remove the errors:
 *  Interface errors.  
 *  Behavioral or performance error.
 
-![black body](https://cloud.githubusercontent.com/assets/7643806/7298105/f9fcfa8a-e9ea-11e4-8fdf-71627d60dcfc.PNG)
+![blackbody](https://cloud.githubusercontent.com/assets/7643806/7298268/0e5718c0-e9ec-11e4-984a-40c041ed3bda.PNG)
 
 ####9.2 White Box testing:  
 The White Box testing or Structural testing performs close operation of procedural details. They test the software logical path by having test cases exercising specific sets of conditions and loops.  White Box testing is done in the project to remove the errors.  
@@ -20,5 +20,5 @@ The White Box testing or Structural testing performs close operation of procedur
 
 
 
-![white body](https://cloud.githubusercontent.com/assets/7643806/7298153/50d8c3d4-e9eb-11e4-8751-08b9240ec23b.PNG)
+![white body diagram](https://cloud.githubusercontent.com/assets/7643806/7298302/3e9dabb6-e9ec-11e4-8201-23eff506625d.PNG)
    
