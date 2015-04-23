@@ -15,6 +15,9 @@ Step 3:
 
 Step 4:
 
-follow the path textfiles
+follow the path textfiles -> Notices -> 
 
 ![1 28](https://cloud.githubusercontent.com/assets/7643806/7296352/6447f282-e9dc-11e4-8433-d3bbf7184691.PNG)
+
+
+![1 31](https://cloud.githubusercontent.com/assets/7643806/7296449/6b50e65a-e9dd-11e4-9bdf-037f5bed4529.PNG)
