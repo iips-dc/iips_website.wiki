@@ -5,7 +5,7 @@ Here we will take the example,** to add exam fee submission notice on the websit
 
 step 1:
 
-![step1 1](https://cloud.githubusercontent.com/assets/7643806/7295906/35973352-e9d8-11e4-8a80-c4e073a4ead1.PNG)
+![initializing](https://cloud.githubusercontent.com/assets/7643806/7297562/5699a0a8-e9e7-11e4-9a39-1d822c9ec1b5.PNG)
 
 step 2:  Convert the file format into pdf.
 
@@ -42,4 +42,8 @@ editing notices.txt
 after editing it will look like this
 
 ![final submiss](https://cloud.githubusercontent.com/assets/7643806/7296992/265d3bde-e9e2-11e4-86f1-09d3fed15be4.PNG)
+
+Finally the notice is added
+
+![final output](https://cloud.githubusercontent.com/assets/7643806/7297591/70a44c0a-e9e7-11e4-87be-2c7ae5fb8537.PNG)
 
