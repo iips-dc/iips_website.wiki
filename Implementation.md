@@ -21,3 +21,6 @@ follow the path textfiles -> Notices ->
 
 
 ![1 31](https://cloud.githubusercontent.com/assets/7643806/7296449/6b50e65a-e9dd-11e4-9bdf-037f5bed4529.PNG)
+
+
+![1 35](https://cloud.githubusercontent.com/assets/7643806/7296514/f11d34dc-e9dd-11e4-85f4-ce2d65ac47a8.PNG)
