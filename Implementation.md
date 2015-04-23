@@ -12,3 +12,9 @@ step 2:  Convert the file format into pdf.
 Step 3:
 
 ![step 1 23](https://cloud.githubusercontent.com/assets/7643806/7296213/047dfea6-e9db-11e4-9629-53463937222f.PNG)
+
+Step 4:
+
+follow the path textfiles
+
+![1 28](https://cloud.githubusercontent.com/assets/7643806/7296352/6447f282-e9dc-11e4-8433-d3bbf7184691.PNG)
