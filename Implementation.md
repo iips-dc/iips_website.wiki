@@ -4,6 +4,7 @@ Small procedure of how to update the website information:
 Here we will take the example,** to add exam fee submission notice on the website **
 
 step 1:
+
 ![step1 1](https://cloud.githubusercontent.com/assets/7643806/7295906/35973352-e9d8-11e4-8a80-c4e073a4ead1.PNG)
 
 step 2:  Convert the file format into pdf.
