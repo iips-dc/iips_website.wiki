@@ -8,3 +8,7 @@ step 1:
 ![step1 1](https://cloud.githubusercontent.com/assets/7643806/7295906/35973352-e9d8-11e4-8a80-c4e073a4ead1.PNG)
 
 step 2:  Convert the file format into pdf.
+
+Step 3:
+
+![step 1 23](https://cloud.githubusercontent.com/assets/7643806/7296213/047dfea6-e9db-11e4-9629-53463937222f.PNG)
