@@ -26,8 +26,7 @@ follow the path textfiles -> Notices -> notices.txt
 ![1 35](https://cloud.githubusercontent.com/assets/7643806/7296514/f11d34dc-e9dd-11e4-85f4-ce2d65ac47a8.PNG)
 
 
-
-![160](https://cloud.githubusercontent.com/assets/7643806/7296608/b029a50e-e9de-11e4-865c-8b6dac8f4325.PNG)
+![blank notice board1](https://cloud.githubusercontent.com/assets/7643806/7296775/594eaa34-e9e0-11e4-9bf6-de428608ac60.PNG)
 
 Notice board before editing notices.txt
 
