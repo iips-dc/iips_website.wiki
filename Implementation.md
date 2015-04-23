@@ -31,3 +31,6 @@ follow the path textfiles -> Notices -> notices.txt
 Notice board before editing notices.txt
 
 ![199](https://cloud.githubusercontent.com/assets/7643806/7296674/5230bd42-e9df-11e4-98ac-891c3bf93180.PNG)
+
+editing notices.txt
+![afterediting1](https://cloud.githubusercontent.com/assets/7643806/7296893/610d5350-e9e1-11e4-832b-037fe6895e0a.PNG)
