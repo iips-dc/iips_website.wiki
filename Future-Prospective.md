@@ -1,1 +1,4 @@
 ##10.Future Prospective
+
+The project can be further expanded  to create a simple, dynamic,easy to navigate, effective website which
+automates the result procedure, request issuing system (bonafide, marksheets) inside IIPS. The users of the IIPS can manage (create,edit, view) the profile in real time.The intended users of the system are students, staff, faculties and visitors. The website will able to mange the users data, display the information about the Institute, result display, issue/track requests and complaints. The system accepts the request for marksheets or miscellaneous request to be fullfilled by the AO, Director, MIA, BO or concerning authority. Thus Now a BF can add the marks data to create automatic results. The benefits of this will be  that once the  student is logged in he can interact with the system from anywhere in the world.
