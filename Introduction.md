@@ -19,13 +19,14 @@ The following points describe the problem domain at the client organization:-
 * In the old site code was not intended and comments in code was not mentioned.
 
 ## Aim
-Our main aim is to update in real time all visitor of the site who are willing to know about institute's recent activity.
+Our main aim is to update in real time all visitor of the site who are willing to know about institute's recent activity.The purpose of this project is to create a simple,static,easy to navigate,effective website with mobile responsive design which automates the result procedure,request issuing system(bonified,mark sheets)inside IIPS.The users of the IIPS can get updates about the institute in the real time .The intended users of the system are students staff, faculties and visitors.
 
 ## Objective
-The purpose of this project is to create a simple,static,easy to navigate,effective website with mobile responsive design which automates the result procedure,request issuing system(bonified,mark sheets)inside IIPS.The users of the IIPS can get updates about the institute in the real time .The intended users of the system are students staff, faculties and visitors.
+The IIPS website being created will be a decentralized system,where authorized users(maintainer) will be responsible for its updating so that students can get updates of the recent activities.The students can view their result,forth coming events and any recent information in real time .
 
 ## Project Goals
-The IIPS website being created will be a decentralized system,where authorized users(maintainer) will be responsible for its updating so that students can get updates of the recent activities.The students can view their result,forth coming events and any recent information in real time .
+The goal of the IIPS website project is to make a fully automated system for our organization which will help in smooth and proper functioning of the organization and achieving the mile stone of paperless organization.
+
 
 ## Benefits
 The various benefits that can be realized from this project are as follows:
