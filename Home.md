@@ -9,6 +9,7 @@ following:
 * Learning project management activities used for the project.
 * User manual to answer all user's query and FAQs.
 * Guide lines for those who want to develop webiste similar like IIPS's Website.
+
 |Introduction|Feasibility|Analysis|Project planning|Design|Implementation|Code Snippet|Testing|Future Prospective|
 |------------|:---------:|:------:|:--------------:|:----:|:------------:|:----------:|:-----:|-----------------:|
 |    | right-ali | $1600  |                |      |              |            |       |                  |
