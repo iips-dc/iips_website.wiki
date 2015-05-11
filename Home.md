@@ -1,6 +1,8 @@
 ##Welcome to the IIPS WEBSITE Documentation!
 
 ![iips logo](https://cloud.githubusercontent.com/assets/7643806/7563444/e0f54506-f7fa-11e4-803d-10ec44863451.PNG)
+
+
 Technological advancements,change in requriements,alteration of government policies are the prime factors for development of new system.A well defined document will provide sustainability and maintainability to this newly developed system .Since this system is developed by a particular batch of students and will be maintained by another batch of the students,so a well designed document is must needed. This document will bridge the communication gap between two batches.It is helpfull and usable asset for IIPS-DC.This document of "IIPS Website" is a reference document for the
 following:
 * Future enhancement of "IIPS Website".
